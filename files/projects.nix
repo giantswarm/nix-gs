@@ -93,6 +93,7 @@ in [
   "area-oncall-scheduler"
   "pagerduty-config"
   "rfc"
+  "prometheus-rules"
 
   "aws-account-setup"
   "giantswarm-aws-account-prerequisites"
