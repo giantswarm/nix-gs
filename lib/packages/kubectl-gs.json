@@ -1,8 +1,8 @@
 {
   "owner": "giantswarm",
   "repo": "kubectl-gs",
-  "version": "7.0.3",
+  "version": "8.0.0",
   "sourceType": "github",
-  "hash": "sha256-OPbDVyfWcH9JtqAwB8f9MeG1nU58uzEK7SPXhtslJY8=",
-  "vendorHash": "sha256-1L1ZZGU/NoUlv37Ng7QsXUjpcVQTYsaEJlLMlD/RvJQ="
+  "hash": "sha256-grVW1XTSJUJulk1ILxtE+o1jYzpRvAHuKzVadz3HY0k=",
+  "vendorHash": "sha256-6j2WIRtWGs8Ly6QtALW007oCXEMxeTYiAPo23aQbmcg="
 }

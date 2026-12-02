@@ -1,8 +1,8 @@
 {
   "owner": "giantswarm",
   "repo": "muster",
-  "version": "5.66.2",
+  "version": "5.67.0",
   "sourceType": "github",
-  "hash": "sha256-oKidRUU32Q7GzvgoUFsruLBCP+a1/zYLUc/hV3FXsn4=",
-  "vendorHash": "sha256-fALMIi0PFtUxP0O56B8PH594npU7EKijQWPMIGRtp5M="
+  "hash": "sha256-L8xh+oM1+P/4/g6KJ7AwKZBGLaLlfjQaBqYdlzysEqk=",
+  "vendorHash": "sha256-LSWPBcu9lpDA7reOhSd27T0WOPhCFNmio1qzLHD7IHs="
 }

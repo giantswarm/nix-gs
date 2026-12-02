@@ -1,8 +1,8 @@
 {
   "owner": "giantswarm",
   "repo": "agentlab",
-  "version": "0.140.3",
+  "version": "0.141.0",
   "sourceType": "github",
-  "hash": "sha256-8F2Hn4RsRbdeVW+sK0g34Ohq4YOAi2Oht49K1tSOtCk=",
-  "vendorHash": "sha256-kN73rx+82WGv06YWQnbrTOt7RM8HAw2rxK+6odObnsE="
+  "hash": "sha256-x+iFLXjwe9YZqI8o/wPuiYj8htPW8C6ihmwx/pafLrs=",
+  "vendorHash": "sha256-yCo7gc7dYD4aMg245//egJkNmT3Qw67DXy+aMy+yXZY="
 }
