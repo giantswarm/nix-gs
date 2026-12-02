@@ -92,6 +92,7 @@ in [
   "oncall-shift-reporter"
   "area-oncall-scheduler"
   "pagerduty-config"
+  "rfc"
 
   "aws-account-setup"
   "giantswarm-aws-account-prerequisites"
