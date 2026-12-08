@@ -48,19 +48,19 @@ in [
       }
     ];
   })
-  (rec {
-    name = "patty";
+  {
+    name = "gs-patty";
     # Lives under teemow, not the giantswarm org, so `gsProject` can't build
     # its URL; it is Giant Swarm tooling all the same (Marge's sister), so it
     # sits under gs/ with the rest.
-    path = "${groupDir}/${name}";
+    path = "${groupDir}/patty";
     repos = [
       {
         name = "origin";
-        url = "git@github.com:teemow/${name}.git";
+        url = "git@github.com:teemow/patty.git";
       }
     ];
-  })
+  }
 ] ++ (builtins.map gsProject [
   "roadmap"
   "giantswarm"
