@@ -1,8 +1,8 @@
 {
   "owner": "giantswarm",
   "repo": "architect",
-  "version": "8.6.48",
+  "version": "8.6.49",
   "sourceType": "github",
-  "hash": "sha256-YU/6AzHCddTvJmJdxSCgeSXtJGQKyrxZ3CyQst/P1pM=",
-  "vendorHash": "sha256-hILfXJvZTDzpn41gkl+eAvcVCPxfKwAav9OfWMUV1qA="
+  "hash": "sha256-mKkvufIr+pEpcyB70/7wbRePguM1SbC34QEbp6i11KU=",
+  "vendorHash": "sha256-T5uA8aq2EjdhPelVq+gkPBHGeHmzzrIhQV26UeJKy8g="
 }
