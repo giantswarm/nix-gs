@@ -44,6 +44,9 @@ const REQUIRED_FIELDS = ["version", "sourceType", "vendorHash", "owner", "repo",
 
 # Hint shown when a private source cannot be fetched by the build process
 const PRIVATE_CREDS_MARKER = "NIX_GITHUB_PRIVATE_"
+# curl's message when GitHub rejects the credentials it was sent (bad, expired or
+# revoked token). Unlike a missing variable, the fetch gets as far as the request.
+const REJECTED_CREDS_MARKER = "The requested URL returned error: 401"
 
 # Main entry point
 def main [
@@ -349,6 +352,14 @@ def parse-hash-from-build [name: string, hash_type: string]: nothing -> string {
             print $"  needs ($PRIVATE_CREDS_MARKER)USERNAME and ($PRIVATE_CREDS_MARKER)PASSWORD set."
             print $"  See README \"Private sources\"."
             error make { msg: $"Missing ($PRIVATE_CREDS_MARKER)* in the build environment for ($name)" }
+        }
+
+        if ($stderr | str contains $REJECTED_CREDS_MARKER) {
+            print $"  (ansi red)Error: GitHub rejected the build process's credentials for ($name) \(HTTP 401\)(ansi reset)"
+            print $"  The nix-daemon has ($PRIVATE_CREDS_MARKER)USERNAME and ($PRIVATE_CREDS_MARKER)PASSWORD set,"
+            print $"  but the token is invalid, expired or revoked. Rotate it -- your shell's"
+            print $"  gh/git credentials are not used. See README \"Private sources\"."
+            error make { msg: $"GitHub rejected ($PRIVATE_CREDS_MARKER)* credentials \(401\) for ($name)" }
         }
 
         print $"  (ansi red)Error: Could not find hash in build output(ansi reset)"
