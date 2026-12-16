@@ -1,8 +1,8 @@
 {
   "owner": "giantswarm",
   "repo": "opsctl",
-  "version": "12.1.1",
+  "version": "12.2.0",
   "sourceType": "github",
-  "hash": "sha256-8WuDtfA3A+RACrQ5c0Gxof4iEqVdgez6L9e6RKVq7o8=",
-  "vendorHash": "sha256-pDmVc00h7bJbtNaMvM0kAoxch9VT+bcxhO94naZ+gcM="
+  "hash": "sha256-GLlCNrF/LWykmkZ2HSgWTvdezhz6/H4EqpX3ucmokFE=",
+  "vendorHash": "sha256-kdKFdB9d+Msg3zyeD98XkVO1Kd9cFuV4bBU2IBHIWCA="
 }
