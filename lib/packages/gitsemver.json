@@ -1,8 +1,8 @@
 {
   "owner": "giantswarm",
   "repo": "gitsemver",
-  "version": "3.1.5",
+  "version": "3.1.6",
   "sourceType": "github",
-  "hash": "sha256-DALP27t1TMd2+otQ5Aa13nPlRe5MKlwrK6y1W37TIf4=",
-  "vendorHash": "sha256-bm8UqyWvBNIiZlRi3o59d6I/GpT1tpskSX0hcMQS5nQ="
+  "hash": "sha256-1OlziOwQ8YInetkO7+VLLaPT02RCR2vUWS1XiuK94GQ=",
+  "vendorHash": "sha256-n3jkD+0oI9vpLBBl6OJtFAkQMbmzhJ4hs6DY1GJdWY4="
 }
