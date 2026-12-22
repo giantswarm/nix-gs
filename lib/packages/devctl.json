@@ -1,8 +1,8 @@
 {
   "owner": "giantswarm",
   "repo": "devctl",
-  "version": "8.184.9",
+  "version": "8.185.0",
   "sourceType": "github",
-  "hash": "sha256-SJYZ8iJoWwxdAAbzKfcyzA5BgqrA8X4AEDJotQV3/C4=",
-  "vendorHash": "sha256-+R+5JNKUBbvV9X4SkWxN0ZJJV4WYVVrE9FbE81SSb84="
+  "hash": "sha256-jVggJe/AUChK4ve4z1cyTU6CWaDao08X6Tgi84FmnJ0=",
+  "vendorHash": "sha256-Ikbw5gsGNBfsWUmStL0ulLNt6IhPUYn/mWXFXlQCj4k="
 }
